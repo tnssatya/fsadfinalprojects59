@@ -1,0 +1,55 @@
+.auth-shell {
+  min-height: calc(100vh - 64px);
+  display: grid;
+  place-items: center;
+  padding: 24px 16px 48px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 520px;
+  border-radius: 22px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: var(--shadow);
+  padding: 18px;
+}
+
+.auth-header h1 {
+  font-size: 28px;
+}
+
+.auth-header p {
+  color: var(--muted);
+  margin: 0 0 14px;
+}
+
+.auth-form {
+  display: grid;
+  gap: 12px;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+  text-align: left;
+}
+
+.field span {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.auth-footer {
+  margin-top: 14px;
+  color: var(--muted);
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.auth-footer a {
+  color: rgba(255, 255, 255, 0.92);
+  text-decoration: underline;
+}

@@ -1,0 +1,29 @@
+.DS_Store
+Thumbs.db
+
+# IntelliJ / VS Code
+.idea/
+.vscode/
+
+# Env / secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Backend (Maven / Spring)
+Backend/target/
+Backend/.mvn/wrapper/maven-wrapper.jar
+Backend/.mvn/wrapper/maven-wrapper.properties
+Backend/*.iml
+Backend/logs/
+
+# Frontend (Node / Vite)
+Frontend/node_modules/
+Frontend/dist/
+Frontend/.vite/
+Frontend/npm-debug.log*
+Frontend/yarn-debug.log*
+Frontend/yarn-error.log*
+Frontend/pnpm-debug.log*
+

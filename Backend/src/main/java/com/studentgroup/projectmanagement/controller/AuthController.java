@@ -1,0 +1,34 @@
+package com.studentgroup.projectmanagement.controller;
+
+import org.springframework.web.bind.annotation.CrossOrigin;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.studentgroup.projectmanagement.dto.AuthResponse;
+import com.studentgroup.projectmanagement.dto.LoginRequest;
+import com.studentgroup.projectmanagement.dto.RegisterRequest;
+import com.studentgroup.projectmanagement.service.AuthService;
+
+@CrossOrigin(origins = {"http://localhost:5173", "http://localhost:5174"})
+@RestController
+@RequestMapping("/api/auth")
+public class AuthController {
+
+    private final AuthService authService;
+
+    public AuthController(AuthService authService) {
+        this.authService = authService;
+    }
+
+    @PostMapping("/register")
+    public AuthResponse register(@RequestBody RegisterRequest request) {
+        return authService.register(request.getName(), request.getEmail(), request.getPassword(), request.getRole());
+    }
+
+    @PostMapping("/login")
+    public AuthResponse login(@RequestBody LoginRequest request) {
+        return authService.login(request.getEmail(), request.getPassword());
+    }
+}
